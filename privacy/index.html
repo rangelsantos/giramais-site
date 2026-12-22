@@ -3,284 +3,226 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Politica de Privacidade | Gira Mais</title>
-  <meta name="description" content="Politica de privacidade publica do app Gira Mais.">
-  <meta name="theme-color" content="#1553A6">
-  <meta property="og:title" content="Politica de Privacidade | Gira Mais">
-  <meta property="og:description" content="Politica publica do Gira Mais para uso em GitHub Pages e link direto na Google Play.">
+  <title>Política de Privacidade · Gira Mais</title>
+  <meta name="description" content="Política de Privacidade do aplicativo Gira Mais.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://rangelsantos.github.io/giramais-site/privacy/index.html">
+  <meta property="og:title" content="Política de Privacidade · Gira Mais">
+  <meta property="og:description" content="Política de Privacidade do aplicativo Gira Mais.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rangelsantos.github.io/giramais-site/privacy/index.html">
   <meta property="og:image" content="https://rangelsantos.github.io/giramais-site/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Politica de Privacidade | Gira Mais">
-  <meta name="twitter:description" content="Politica publica do app Gira Mais.">
-  <meta name="twitter:image" content="https://rangelsantos.github.io/giramais-site/assets/og-image.png">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/logo-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../assets/logo-16.png">
   <link rel="shortcut icon" href="../assets/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/logo-180.png">
   <link rel="manifest" href="../site.webmanifest">
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../assets/doc.css">
 </head>
 <body>
-  <div class="page-glow" aria-hidden="true"></div>
-  <header class="site-header">
-    <div class="site-shell header-row">
-      <a class="brand" href="../index.html">
-        <img class="brand-logo" src="../assets/logo-64.png" alt="Logo do Gira Mais">
-        <span>
-          <strong>Gira Mais</strong>
-          <small>Politica de privacidade</small>
-        </span>
-      </a>
-      <nav class="main-nav" aria-label="Principal">
-        <a href="../index.html">Home</a>
-        <a href="#dados">Dados</a>
-        <a href="#permissoes">Permissoes</a>
-        <a href="#contato">Contato</a>
-      </nav>
-    </div>
-  </header>
+<header class="bar">
+  <div class="in">
+    <a class="home" href="../index.html"><img src="../assets/icone-sem-borda.svg" alt="" width="32" height="32">Gira Mais</a>
+    <nav aria-label="Documentos">
+      <a href="../termos/index.html">Termos de uso</a>
+      <a href="./index.html" aria-current="page">Privacidade</a>
+    </nav>
+  </div>
+</header>
 
-  <main class="section-gap policy-page">
-    <div class="site-shell policy-stack">
-      <section class="policy-hero surface-card">
-        <div>
-          <p class="eyebrow">Politica publica do app</p>
-          <h1>Politica de Privacidade do Gira Mais</h1>
-          <p>
-            Ultima atualizacao: <strong>9 de novembro de 2026</strong>.
-            Versao da politica: <strong>2026-11-09</strong>.
-            Esta pagina descreve como o Gira Mais trata dados locais do usuario,
-            quais permissoes solicita e em que condicoes usa acessibilidade,
-            OCR, overlay, notificacoes e camera.
-          </p>
-        </div>
-        <div class="hero-chips" aria-label="Resumo da politica">
-          <span class="chip chip-emerald">Processamento local</span>
-          <span class="chip">OCR local; telemetria tecnica via HTTPS</span>
-          <span class="chip">Plano gratuito com anuncios; Pro sem anuncios</span>
-          <span class="chip">Link direto para Play Store</span>
-        </div>
-      </section>
+<main>
+  <h1>Política de Privacidade</h1>
+  <p class="meta">Versão 2026-12-22 · Última atualização: 22 de dezembro de 2026</p>
 
-      <nav class="policy-nav surface-card" aria-label="Secoes da politica">
-        <a href="#dados">Dados tratados</a>
-        <a href="#nao-fazemos">O que nao fazemos</a>
-        <a href="#publicidade">Publicidade e consentimento</a>
-        <a href="#acessibilidade">Uso de acessibilidade</a>
-        <a href="#permissoes">Permissoes</a>
-        <a href="#retencao">Retencao e armazenamento</a>
-        <a href="#enderecos">Enderecos e navegacao</a>
-        <a href="#direitos">Direitos do usuario</a>
-        <a href="#seguranca">Seguranca</a>
-        <a href="#contato">Contato</a>
-      </nav>
+  <section class="summary" aria-labelledby="resumo">
+    <h2 id="resumo">Em resumo</h2>
+    <ul>
+      <li>As ofertas são lidas e calculadas no seu aparelho. Nada disso vai para servidores do Gira Mais.</li>
+      <li>O app não toca, não digita e não age em seu nome nos apps monitorados.</li>
+      <li>O plano gratuito tem anúncios do Google AdMob. O Pro não tem anúncios.</li>
+      <li>Google Play (assinatura), ML Kit (telemetria técnica) e anúncios se comunicam com o Google, como descrito abaixo.</li>
+      <li>Você pode apagar histórico, vídeos, diagnóstico e preferências a qualquer momento.</li>
+    </ul>
+  </section>
 
-      <section id="dados" class="policy-section surface-card">
-        <h2>1. Dados tratados pelo app</h2>
-        <p>
-          O Gira Mais processa localmente os dados necessarios para as funcoes ativadas pelo usuario.
-          O app nao depende de servidores para calcular indicadores ou exibir resultados. O SDK ML Kit
-          coleta telemetria operacional limitada. Google Play Billing, UMP e Google Mobile Ads realizam as comunicacoes externas descritas abaixo.
-        </p>
-        <div class="policy-grid three-up">
-          <article class="policy-item">
-            <h3>Ofertas visiveis em apps monitorados</h3>
-            <p>Conteudo visivel de valor, distancia, tempo, nota, metodo de pagamento e contexto operacional da oferta.</p>
-          </article>
-          <article class="policy-item">
-            <h3>Captura local para OCR</h3>
-            <p>Quando a arvore de acessibilidade nao expoe campos suficientes, o app pode capturar a tela localmente para OCR no proprio aparelho.</p>
-          </article>
-          <article class="policy-item">
-            <h3>Historico e resumo operacional</h3>
-            <p>Campos consolidados da oferta, como valor, distancia, tempo, nota, enderecos, lucro e classificacao, podem ser gravados localmente no historico.</p>
-          </article>
-          <article class="policy-item">
-            <h3>Diagnostico tecnico local</h3>
-            <p>Logs internos rotativos de leitura de corridas, Camera e execucao do app registram eventos, estado de memoria, bateria e permissoes, modelo e versao do Android, motivos de encerramento do processo, erros e stack traces, alem de linhas OCR e variaveis extraidas. Saem do aparelho somente quando o usuario toca em "Enviar diagnostico" e escolhe o destino no menu de compartilhamento do Android.</p>
-          </article>
-          <article class="policy-item">
-            <h3>Camera</h3>
-            <p>Videos gravados localmente em <code>Movies/GiraMais</code>, com catalogo local de metadados para listagem e limpeza.</p>
-          </article>
-          <article class="policy-item">
-            <h3>Preferencias locais do app</h3>
-            <p>Configuracoes de overlay, areas de risco, monitoramento, lucratividade e camera sao mantidas localmente no armazenamento interno do app.</p>
-          </article>
-          <article class="policy-item">
-            <h3>Custos de lucratividade</h3>
-            <p>Dados financeiros informados pelo usuario para calcular custo por km e lucro real ficam somente nas preferencias locais.</p>
-          </article>
-          <article class="policy-item">
-            <h3>Areas de risco</h3>
-            <p>Localidades cadastradas pelo usuario sao comparadas localmente com inicio e destino para exibir alerta no balao.</p>
-          </article>
-          <article class="policy-item">
-            <h3>Assinatura Premium</h3>
-            <p>A Google Play processa compra, renovacao, cancelamento e restauracao. O aplicativo consulta e confirma compras diretamente pela Play, sem servidor proprio. O app guarda apenas um cache local criptografado com Android Keystore, valido offline por ate 24 horas; o token tecnico nao e exibido nem gravado em logs.</p>
-          </article>
-          <article class="policy-item">
-            <h3>Telemetria operacional do ML Kit</h3>
-            <p>Para diagnostico e analise de uso do SDK, o ML Kit envia via HTTPS dados tecnicos de dispositivo/app, identificador por instalacao, desempenho, configuracao da API, tamanhos, eventos e erros. Imagens, texto OCR e resultados nao sao enviados ao Google.</p>
-          </article>
-        </div>
-      </section>
+  <nav class="toc" aria-labelledby="sumario">
+    <h2 id="sumario">Sumário</h2>
+    <ol>
+      <li><a href="#dados">Dados tratados</a></li>
+      <li><a href="#nao-fazemos">O que não fazemos</a></li>
+      <li><a href="#publicidade">Publicidade e escolhas</a></li>
+      <li><a href="#acessibilidade">Serviço de acessibilidade</a></li>
+      <li><a href="#permissoes">Permissões</a></li>
+      <li><a href="#retencao">Armazenamento e retenção</a></li>
+      <li><a href="#enderecos">Endereços</a></li>
+      <li><a href="#direitos">Seus direitos (LGPD)</a></li>
+      <li><a href="#seguranca">Segurança</a></li>
+      <li><a href="#menores">Menores de idade</a></li>
+      <li><a href="#alteracoes">Alterações</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ol>
+  </nav>
 
-      <section id="nao-fazemos" class="policy-section surface-card">
-        <h2>2. O que o Gira Mais nao faz</h2>
-        <ul class="policy-list">
-          <li>Nao envia imagens, audio, videos, texto OCR, ofertas, enderecos, historico ou configuracoes financeiras para servidores do Gira Mais.</li>
-          <li>Nao envia conteudo de corridas ou midia aos SDKs de publicidade. Videos so saem do app quando o usuario aciona "Compartilhar"; enderecos so abrem em outro app por acao direta do usuario.</li>
-          <li>Nao envia diagnosticos automaticamente. O pacote de diagnostico so sai do aparelho quando o usuario toca em "Enviar diagnostico" e escolhe o app e o destinatario.</li>
-          <li>Nao exibe anuncios no plano Pro nem sobre outros aplicativos. O plano gratuito usa Google AdMob em tela interna; Google Play Billing processa a assinatura e ML Kit usa telemetria operacional propria.</li>
-          <li>Nao executa toques, gestos, digitacao, scroll ou navegacao em nome do usuario nos apps monitorados.</li>
-          <li>Nao coleta GPS em segundo plano para enriquecer os enderecos lidos das ofertas.</li>
-          <li>Nao acessa contas bancarias nem dados de pagamento. A cobranca da assinatura e processada pela Google Play.</li>
-        </ul>
-      </section>
+  <h2 id="dados">1. Dados tratados</h2>
+  <p>O Gira Mais processa no aparelho os dados necessários às funções que você ativa. ML Kit, Google Play Billing, UMP e Google Mobile Ads fazem as comunicações externas descritas nesta política.</p>
 
-      <section id="publicidade" class="policy-section surface-card">
-        <h2>Publicidade e escolhas de privacidade</h2>
-        <p>O plano gratuito exibe um banner fixo na tela inicial, abaixo das medias e acima da navegacao. Esse banner nao concede leituras adicionais. O plano gratuito oferece cinco leituras iniciais por dia. Ao esgotar o bloco, voce pode escolher assistir a um anuncio premiado para liberar mais cinco leituras, repetindo o ciclo. Fechar o anuncio antes de receber a recompensa nao libera leituras. A cota inicial renova a meia-noite de Sao Paulo; creditos restantes nao acumulam para o dia seguinte. O plano Pro nao exige anuncios.</p>
-        <p>Contador, limite e identificadores locais de recompensa ficam em SharedPreferences para controlar os blocos e impedir concessao duplicada. Sao renovados no novo dia de uso e removidos ao limpar dados do app; nao sao enviados aos anuncios.</p>
-        <p>Anuncios sao permitidos apos verificar o plano gratuito e a autorizacao do UMP. Quando exigido, a mensagem de consentimento aparece antes das requisicoes. As escolhas podem ser alteradas em Configuracoes &gt; Dados &gt; Privacidade dos anuncios quando exigido pelo UMP. Recusar personalizacao pode permitir anuncios limitados conforme a decisao do UMP.</p>
-        <p>O SDK Google Mobile Ads pode coletar e compartilhar IP (com localizacao aproximada derivada), interacoes com app/anuncios, diagnosticos, Advertising ID, App Set ID e outros identificadores de dispositivo/conta aplicaveis. Os dados sao transmitidos por TLS para publicidade, analytics e prevencao a fraude. O Gira Mais nao fornece aos anuncios ofertas, historico, imagens, OCR, enderecos, audio, videos ou configuracoes financeiras.</p>
-        <p>O UMP gerencia escolhas de privacidade no aparelho e em comunicacao com o Google. A retencao dos dados tecnicos de publicidade e administrada pelos fornecedores; o processamento pode ocorrer fora do Brasil. Consulte a <a href="https://policies.google.com/privacy">Politica de Privacidade do Google</a> e <a href="https://policies.google.com/technologies/partner-sites">como o Google usa dados de parceiros</a>. O Advertising ID pode ser redefinido ou excluido no Android. Limpar dados locais nao exclui dados ja tratados pelos fornecedores.</p>
-        <p>Os SDKs utilizam INTERNET e ACCESS_NETWORK_STATE. O SDK de anuncios incorpora AD_ID e a permissao normal READ_BASIC_PHONE_STATE; esta ultima nao autoriza acesso a chamadas, contatos ou audio.</p>
-      </section>
+  <h3>Conteúdo visível das ofertas nos apps monitorados</h3>
+  <p>Para ler valor, distância, tempo, nota, método de pagamento e contexto da oferta. Processado no aparelho, sem envio a servidores.</p>
 
-      <section id="acessibilidade" class="policy-section surface-card">
-        <h2>3. Por que o Accessibility Service e necessario</h2>
-        <p>
-          Os apps monitorados nao fornecem API publica, webhook ou integracao oficial para entregar ao Gira Mais,
-          em tempo real, os campos estruturados da oferta exibida ao proprio usuario autenticado.
-        </p>
-        <ul class="policy-list">
-          <li>O app le localmente apenas o conteudo visivel da oferta mostrada ao proprio usuario autenticado.</li>
-          <li>Quando a arvore de acessibilidade nao basta, o app usa captura local de tela e OCR on-device como fallback tecnico.</li>
-          <li>Esse uso permanece restrito ao periodo em que o usuario ativa o monitoramento.</li>
-          <li>O app nao usa acessibilidade para controlar outros apps nem para automatizar acoes.</li>
-        </ul>
-      </section>
+  <h3>Capturas de tela no aparelho</h3>
+  <p>Para melhorar o OCR quando a árvore de acessibilidade não basta, recortando a área da oferta. Ficam só na memória durante o processamento. São salvas na galeria apenas se você ativar as capturas automáticas.</p>
 
-      <section id="permissoes" class="policy-section surface-card">
-        <h2>4. Permissoes solicitadas</h2>
-        <div class="policy-grid two-up">
-          <article class="policy-item">
-            <h3>Accessibility Service</h3>
-            <p>Ler o conteudo visivel das ofertas e, quando necessario, permitir captura local da tela para OCR no aparelho.</p>
-          </article>
-          <article class="policy-item">
-            <h3>SYSTEM_ALERT_WINDOW</h3>
-            <p>Exibir o monitoramento flutuante iniciado pelo usuario e, opcionalmente, a miniatura da camera. A gravacao funciona sem esta permissao.</p>
-          </article>
-          <article class="policy-item">
-            <h3>CAMERA e RECORD_AUDIO</h3>
-            <p>Gravar video e audio ambiente, inclusive enquanto o app nao esta visivel. Antes do primeiro pedido, um disclosure separado informa destino, retencao, exclusao, notificacao persistente, controle para parar e compartilhamento somente iniciado pelo usuario.</p>
-          </article>
-          <article class="policy-item">
-            <h3>READ_EXTERNAL_STORAGE / WRITE_EXTERNAL_STORAGE</h3>
-            <p>Uso legado apenas no Android 9 ou inferior. No Android 10+, o app usa somente as URIs que criou no MediaStore, sem permissao ampla de fotos e videos.</p>
-          </article>
-          <article class="policy-item">
-            <h3>FOREGROUND_SERVICE e variantes reais</h3>
-            <p>Inclui as variantes usadas para monitoramento, overlay persistente e gravacao da camera com audio enquanto a funcionalidade estiver ligada pelo usuario.</p>
-          </article>
-          <article class="policy-item">
-            <h3>POST_NOTIFICATIONS</h3>
-            <p>Mostrar notificacoes persistentes e resumos locais. A recusa nao bloqueia monitoramento nem gravacao.</p>
-          </article>
-          <article class="policy-item">
-            <h3>WAKE_LOCK e otimizacao de bateria</h3>
-            <p>WAKE_LOCK ajuda a preservar a gravacao. A isencao de bateria e opcional e gerenciada na tela geral do Android, com instrucoes para aplicar e reverter.</p>
-          </article>
-        </div>
-      </section>
+  <h3>Dados extraídos por OCR</h3>
+  <p>Para calcular R$/km, R$/h, R$/min, lucro (quando ativado), histórico e médias. Processados no aparelho. Campos consolidados podem ir para o histórico local (SQLite); linhas de OCR e variáveis extraídas podem aparecer nos logs locais de diagnóstico.</p>
 
-      <section id="retencao" class="policy-section surface-card">
-        <h2>5. Armazenamento e retencao</h2>
-        <ul class="policy-list">
-          <li><strong>Historico de ofertas:</strong> ate 500 registros locais com remocao automatica dos mais antigos.</li>
-          <li><strong>Banco local de historico:</strong> dados consolidados da oferta, como valor, distancia, tempo, nota, enderecos visiveis e lucro calculado.</li>
-          <li><strong>Catalogo local da camera:</strong> metadados e URIs criadas pelo app; listagem, reproducao, exclusao e retencao usam somente esse catalogo.</li>
-          <li><strong>Logs de diagnostico:</strong> tres conjuntos (leitura de corridas, Camera e execucao geral), cada um com um arquivo ativo e ate 5 arquivos rotativos de cerca de 2 MiB (limite nominal aproximado de 36 MiB), mais ate 3 traces de travamento de ate 512 KiB; os mais antigos sao removidos na rotacao. O zip gerado para envio e temporario e fica no cache do app.</li>
-          <li><strong>Capturas automaticas:</strong> salvas em <code>Pictures/GiraMais</code> apenas se o usuario ativar explicitamente essa funcao.</li>
-          <li><strong>Videos da Camera:</strong> salvos em <code>Movies/GiraMais</code>, com retencao configuravel e limpeza local.</li>
-          <li><strong>Areas de risco:</strong> nomes cadastrados pelo usuario ficam em preferencias locais no armazenamento interno do app.</li>
-          <li><strong>Lucratividade:</strong> custos e limites informados pelo usuario ficam em preferencias locais no armazenamento interno do app.</li>
-          <li><strong>Telemetria do ML Kit:</strong> a retencao e administrada pelo fornecedor. O identificador e vinculado a instalacao e nao foi projetado para identificar unicamente uma pessoa ou dispositivo fisico.</li>
-          <li><strong>Assinatura Pro:</strong> o app mantem somente o cache local criptografado com Android Keystore no dispositivo, por ate 24 horas offline; limpar os dados remove esse cache e a assinatura pode ser restaurada pela Google Play.</li>
-          <li><strong>Backup:</strong> o app nao participa de backup automatico do Google Drive para o conteudo interno gerenciado por ele.</li>
-        </ul>
-      </section>
+  <h3>Endereços de partida e destino</h3>
+  <p>Exibidos pelos apps monitorados. Usados no resumo da notificação e no histórico. Ficam no banco local.</p>
 
-      <section id="enderecos" class="policy-section surface-card">
-        <h2>6. Enderecos, contexto operacional e navegacao</h2>
-        <p>
-          Os enderecos mantidos pelo Gira Mais sao os mesmos enderecos e pontos de rota que ja aparecem visualmente
-          para o proprio usuario na oferta monitorada.
-        </p>
-        <ul class="policy-list">
-          <li>O app nao enriquece localizacao com bases externas, agenda, mapas de terceiros ou GPS em segundo plano.</li>
-          <li>O uso desses enderecos serve para historico local, notificacao local e contexto operacional da oferta.</li>
-          <li>Areas de risco cadastradas sao usadas apenas para comparar localmente com inicio e destino e exibir alerta visual.</li>
-          <li>Se o usuario tocar em acoes de rota nas notificacoes, o endereco pode ser aberto no app de mapas escolhido no dispositivo. Esse repasse ocorre somente por acao direta do usuario.</li>
-        </ul>
-      </section>
+  <h3>Áreas de risco</h3>
+  <p>Localidades que você cadastra, comparadas no aparelho com partida e destino para mostrar o alerta no balão. Ficam nas preferências locais do app.</p>
 
-      <section id="direitos" class="policy-section surface-card">
-        <h2>7. Direitos do usuario</h2>
-        <ul class="policy-list">
-          <li><strong>Acessar:</strong> consultar historico e dados mantidos localmente pelo app.</li>
-          <li><strong>Excluir historico:</strong> usar "Limpar" na tela de Historico.</li>
-          <li><strong>Excluir videos:</strong> apagar um item ou todas as gravacoes na galeria da Camera.</li>
-          <li><strong>Excluir capturas:</strong> apagar imagens de <code>Pictures/GiraMais</code> na galeria do dispositivo.</li>
-          <li><strong>Excluir logs de diagnostico:</strong> Configuracoes &gt; Dados &gt; Apagar diagnostico.</li>
-          <li><strong>Excluir preferencias:</strong> abrir Configuracoes &gt; Dados &gt; Gerenciar dados do app e limpar os dados do Gira Mais no Android.</li>
-          <li><strong>Privacidade dos anuncios:</strong> Configuracoes &gt; Dados &gt; Privacidade dos anuncios, quando exigido pelo UMP; controles de Advertising ID no Android.</li>
-          <li><strong>Revogar consentimento:</strong> desativar acessibilidade, revogar permissoes concedidas ou desinstalar o app.</li>
-          <li><strong>Retificar:</strong> o historico representa leitura automatica local; o app nao edita retroativamente o que foi detectado na oferta original.</li>
-        </ul>
-      </section>
+  <h3>Métricas das ofertas</h3>
+  <p>Valor, distância, tempo, nota e lucro calculado, exibidos no balão, na notificação e no histórico. Banco local, com no máximo 500 registros; os mais antigos são removidos.</p>
 
-      <section id="seguranca" class="policy-section surface-card">
-        <h2>8. Seguranca</h2>
-        <ul class="policy-list">
-          <li>Imagens, texto e resultados do OCR sao processados localmente e nao sao enviados ao Google.</li>
-          <li>A telemetria operacional do ML Kit e criptografada em transito por HTTPS.</li>
-          <li>Preferencias e configuracoes locais do app ficam no armazenamento interno, sob o sandbox do Android.</li>
-          <li>Banco local protegido pelo sandbox do Android.</li>
-          <li>Screenshots temporarios sao descartados quando a opcao de salvamento automatico nao esta ativada.</li>
-          <li>O app nao e direcionado a menores de 18 anos.</li>
-        </ul>
-      </section>
+  <h3>Custos de lucratividade</h3>
+  <p>Valores que você informa para calcular custo por km e lucro. Ficam nas preferências locais do app.</p>
 
-      <section id="contato" class="policy-section surface-card">
-        <h2>9. Contato</h2>
-        <p>Para questoes sobre privacidade ou uso do app, entre em contato por:</p>
-        <div class="contact-card">
-          <strong>E-mail</strong>
-          <a href="mailto:rangelacme@gmail.com">rangelacme@gmail.com</a>
-        </div>
-        <p class="policy-note">
-          Esta pagina foi preparada para uso publico, inclusive como URL direta de politica de privacidade em plataformas de distribuicao como a Google Play.
-        </p>
-      </section>
-    </div>
-  </main>
+  <h3>Câmera: vídeos e catálogo</h3>
+  <p>Vídeos gravados ficam em <code>Movies/GiraMais</code>, com limpeza conforme a retenção escolhida. Um catálogo local (<code>camera_recordings.db</code>) guarda identificador, endereço local, nome, tamanho, duração e horários de cada vídeo, para listar, validar, excluir e aplicar a retenção.</p>
 
-  <footer class="site-footer">
-    <div class="site-shell footer-row">
-      <div>
-        <strong>Gira Mais</strong>
-        <p>Politica publica, leitura local e suporte por e-mail.</p>
-      </div>
-      <div class="footer-links">
-        <a href="../index.html">Voltar para a home</a>
-        <a href="mailto:rangelacme@gmail.com">rangelacme@gmail.com</a>
-      </div>
-    </div>
-  </footer>
+  <h3>Preferências do app</h3>
+  <p>Balão, monitoramento, filtros do histórico, lucratividade e câmera. Ficam no armazenamento interno do app, protegido pelo sandbox do Android.</p>
+
+  <h3>Telemetria operacional do ML Kit</h3>
+  <p>Enviada pelo SDK ao Google por HTTPS para diagnóstico e análise de uso do próprio SDK. Pode incluir fabricante e modelo, versão e build do Android, aceleradores de ML, pacote e versão do app, identificador por instalação, latência, formato, resolução e tamanho de entrada e saída, versão do recurso, tipo de evento e códigos de erro. Imagens, texto reconhecido e resultados do OCR não são enviados ao Google.</p>
+
+  <h3>Assinatura Pro</h3>
+  <p>Compra e pagamento são processados pela Google Play. O app consulta e confirma compras diretamente na Play, sem servidor próprio, e guarda um cache local criptografado com Android Keystore, válido offline por até 24 horas. Tokens de compra são usados só na comunicação com a Play e não vão para logs.</p>
+
+  <h3>Cota de leituras e recompensas</h3>
+  <p>Contador, limite e identificadores locais de recompensa, para controlar os blocos gratuitos e evitar crédito duplicado. Ficam nas preferências locais, são renovados a cada dia e removidos ao limpar os dados do app. Não são enviados aos anúncios.</p>
+
+  <h3>Publicidade (plano gratuito)</h3>
+  <p>O SDK do Google AdMob pode coletar e compartilhar IP (e a localização aproximada derivada dele), interações com o app e com anúncios, diagnósticos, Advertising ID, App Set ID e outros identificadores de dispositivo ou conta aplicáveis, transmitidos por TLS ao Google e aos participantes da publicidade, conforme suas escolhas de privacidade.</p>
+
+  <h3>Diagnóstico técnico local</h3>
+  <p>Logs internos rotativos com eventos do app, estado de memória, bateria e permissões, modelo e versão do Android, motivos de encerramento, erros e stack traces, além de linhas de OCR e variáveis extraídas. Só saem do aparelho quando você toca em “Enviar diagnóstico” e escolhe o destino.</p>
+
+  <h3>Escolhas de privacidade (UMP)</h3>
+  <p>Gerenciadas pelo SDK UMP no aparelho e em comunicação com o Google, para mostrar as mensagens exigidas e respeitar seu consentimento.</p>
+
+  <h2 id="nao-fazemos">2. O que não fazemos</h2>
+  <ul>
+    <li>Não enviamos imagens, áudio, vídeos, texto de OCR, ofertas, endereços, histórico ou dados financeiros para servidores do Gira Mais.</li>
+    <li>Não enviamos conteúdo das ofertas nem mídia aos SDKs de publicidade. Um vídeo só sai do app quando você toca em “Compartilhar”; um endereço só abre em outro app quando você toca na ação de mapa.</li>
+    <li>Não enviamos diagnósticos automaticamente. O pacote só sai quando você toca em “Enviar diagnóstico” e escolhe o app e o destinatário.</li>
+    <li>Não exibimos anúncios no plano Pro nem por cima de outros aplicativos. O gratuito usa Google AdMob em telas do próprio app.</li>
+    <li>Não executamos toques, gestos, digitação, rolagem ou navegação em seu nome nos apps monitorados.</li>
+    <li>Não acessamos contas bancárias nem dados de pagamento. A cobrança da assinatura é feita pela Google Play.</li>
+  </ul>
+  <p>O ML Kit envia a telemetria técnica descrita na seção 1. Segundo o fornecedor, esses dados usam HTTPS e não são transferidos a terceiros.</p>
+
+  <h2 id="publicidade">3. Publicidade e escolhas de privacidade</h2>
+  <p>O plano gratuito mostra um banner fixo na tela inicial, abaixo das médias e acima da navegação. Esse banner não libera leituras.</p>
+  <p>O plano gratuito oferece cinco leituras por dia. Ao terminar o bloco, você pode escolher assistir a um anúncio premiado para liberar mais cinco, repetindo o ciclo. Fechar o anúncio antes da recompensa não libera leituras. A cota renova à meia-noite de São Paulo; créditos que sobram não passam para o dia seguinte. O Pro não tem anúncios.</p>
+  <p>Anúncios só são pedidos depois de confirmado o plano gratuito e a autorização do UMP. Quando exigido, a mensagem de consentimento aparece antes. Você pode mudar suas escolhas em Configurações › Dados › Privacidade dos anúncios, quando o UMP exigir essa opção. Recusar a personalização pode permitir anúncios limitados, conforme a decisão do UMP; isso nunca autoriza o uso de imagens, OCR ou endereços para publicidade.</p>
+  <p>Dados técnicos de publicidade são tratados para publicidade, análise e prevenção a fraude, com retenção definida pelos fornecedores. O processamento pode ocorrer fora do Brasil. Consulte a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a> e <a href="https://policies.google.com/technologies/partner-sites">como o Google usa dados de parceiros</a>. O Advertising ID pode ser redefinido ou excluído nas configurações do Android. Limpar os dados do app não apaga o que os fornecedores já trataram.</p>
+
+  <h2 id="acessibilidade">4. Por que o serviço de acessibilidade é necessário</h2>
+  <ul>
+    <li>Os apps monitorados não oferecem API pública, webhook ou integração oficial que entregue ao Gira Mais, em tempo real, os dados da oferta que você vê na tela.</li>
+    <li>Por isso o Gira Mais lê, no aparelho, o conteúdo visível da oferta já mostrada a você.</li>
+    <li>Quando a árvore de acessibilidade não traz todos os campos, o app usa captura da tela e OCR no aparelho para extrair os mesmos dados.</li>
+    <li>Esse uso vale só enquanto você mantém o monitoramento ligado e nunca envolve toques, digitação, gestos, navegação ou qualquer ação em seu nome.</li>
+  </ul>
+
+  <h2 id="permissoes">5. Permissões</h2>
+  <table>
+    <thead><tr><th scope="col">Permissão</th><th scope="col">Para quê</th></tr></thead>
+    <tbody>
+      <tr><td>Serviço de acessibilidade</td><td>Ler o conteúdo visível das ofertas e, quando necessário, capturar a tela da oferta para OCR no aparelho. Só leitura; o app não age em seu nome.</td></tr>
+      <tr><td>SYSTEM_ALERT_WINDOW</td><td>Mostrar o balão e o indicador do monitoramento flutuante e, se ativada, a miniatura da Câmera. A finalidade é explicada antes da tela do Android. A gravação funciona sem ela quando a miniatura está desligada.</td></tr>
+      <tr><td>CAMERA</td><td>Gravar vídeo, inclusive com o app fora da tela.</td></tr>
+      <tr><td>RECORD_AUDIO</td><td>Gravar o áudio ambiente junto com o vídeo, inclusive com o app fora da tela.</td></tr>
+      <tr><td>READ/WRITE_EXTERNAL_STORAGE</td><td>Só no Android 9 ou anterior, para gravar e abrir vídeos em <code>Movies/GiraMais</code> e capturas em <code>Pictures/GiraMais</code>. No Android 10 ou superior, o app acessa apenas os arquivos que criou, sem permissão ampla de fotos e vídeos.</td></tr>
+      <tr><td>FOREGROUND_SERVICE</td><td>Manter monitoramento e gravação ativos em segundo plano enquanto você os mantém ligados.</td></tr>
+      <tr><td>FOREGROUND_SERVICE_SPECIAL_USE</td><td>Manter o indicador flutuante no Android 14 ou superior durante o monitoramento.</td></tr>
+      <tr><td>FOREGROUND_SERVICE_CAMERA</td><td>Manter a gravação da câmera em primeiro plano no Android 14 ou superior.</td></tr>
+      <tr><td>FOREGROUND_SERVICE_MICROPHONE</td><td>Manter a captura de áudio da Câmera em primeiro plano no Android 14 ou superior.</td></tr>
+      <tr><td>POST_NOTIFICATIONS</td><td>Mostrar a notificação do serviço e o resumo da oferta calculada. Recusar não bloqueia monitoramento nem gravação.</td></tr>
+      <tr><td>INTERNET e ACCESS_NETWORK_STATE</td><td>Comunicação com Google Play, UMP e SDKs do Google.</td></tr>
+      <tr><td>AD_ID</td><td>Identificador de publicidade usado pelo SDK de anúncios, sujeito aos controles do Android e às suas escolhas.</td></tr>
+      <tr><td>READ_BASIC_PHONE_STATE</td><td>Permissão normal incluída pelo SDK de anúncios para informações básicas do telefone. Não dá acesso a chamadas, contatos ou áudio.</td></tr>
+      <tr><td>WAKE_LOCK</td><td>Evitar que o processador durma durante a gravação, reduzindo interrupções.</td></tr>
+    </tbody>
+  </table>
+  <p>O app pode oferecer um atalho para a tela de otimização de bateria do Android. É opcional: a câmera funciona sem a isenção, com aviso de que o sistema pode interromper a gravação em segundo plano e instruções para aplicar ou desfazer.</p>
+  <p>Antes do primeiro pedido de CAMERA ou RECORD_AUDIO, o app mostra um aviso separado e pede sua confirmação. Ele informa gravação em segundo plano, destino local, retenção, exclusão, notificação persistente, controle para parar e compartilhamento só por sua iniciativa. A confirmação é versionada e volta a ser pedida se a finalidade mudar.</p>
+
+  <h2 id="retencao">6. Armazenamento e retenção</h2>
+  <ul>
+    <li><strong>Histórico:</strong> até 500 registros no banco local, com valor, distância, tempo, nota, endereços exibidos e lucro calculado (quando ativado). Os mais antigos são excluídos automaticamente.</li>
+    <li><strong>Catálogo da Câmera:</strong> metadados dos vídeos gravados pelo app (endereço local, nome, tamanho, duração, horários e sessão), em banco local. Listagem, reprodução, exclusão e retenção usam só esses registros.</li>
+    <li><strong>Logs de diagnóstico:</strong> três conjuntos (leitura de ofertas, Câmera e execução geral), cada um com um arquivo ativo e até 5 arquivos rotativos de cerca de 2 MiB (cerca de 36 MiB no total), mais até 3 registros de travamento (ANR) de até 512 KiB. Os mais antigos são removidos na rotação e tudo fica no armazenamento interno do app. “Enviar diagnóstico” gera um zip temporário com esses logs e um resumo do aparelho e abre o menu de compartilhamento do Android; você escolhe o destino.</li>
+    <li><strong>Vídeos da Câmera:</strong> em <code>Movies/GiraMais</code>, com retenção de 7, 15 ou 30 dias, ou manual. A limpeza acontece quando o app volta à tela.</li>
+    <li><strong>Capturas automáticas:</strong> em <code>Pictures/GiraMais</code>, só se você ativar a opção. Não são removidas automaticamente.</li>
+    <li><strong>Preferências:</strong> balão, áreas de risco, monitoramento, filtros, lucratividade, câmera e versão dos avisos aceitos. Removidas ao limpar os dados do app.</li>
+    <li><strong>Assinatura Pro:</strong> a Google Play gerencia compra, renovação, cancelamento e restauração. O app guarda só o cache local criptografado, válido por até 24 horas offline. Limpar os dados remove esse cache; a compra pode ser restaurada pela Play.</li>
+    <li><strong>Telemetria do ML Kit:</strong> retenção definida pelo fornecedor. O identificador é ligado à instalação e não foi feito para identificar uma pessoa ou aparelho físico.</li>
+    <li><strong>Backup:</strong> o app não participa do backup do Google Drive. Os dados não passam para outro aparelho por backup automático.</li>
+  </ul>
+
+  <h2 id="enderecos">7. Endereços e contexto operacional</h2>
+  <ul>
+    <li>Os endereços guardados são os mesmos que os apps monitorados mostram na oferta.</li>
+    <li>O Gira Mais não enriquece, cruza nem compra bases de localização.</li>
+    <li>Não coleta endereços por GPS em segundo plano, agenda, mapas externos ou bases de terceiros.</li>
+    <li>Os endereços servem só para o seu histórico e a notificação local.</li>
+    <li>As áreas de risco são comparadas no aparelho com partida e destino para gerar o alerta no balão.</li>
+    <li>Se você tocar numa ação de rota, o endereço abre no app de mapas escolhido no aparelho.</li>
+  </ul>
+
+  <h2 id="direitos">8. Seus direitos (LGPD)</h2>
+  <ul>
+    <li><strong>Acessar:</strong> veja os dados no Histórico do app.</li>
+    <li><strong>Corrigir:</strong> não se aplica ao histórico, que registra o que foi lido automaticamente.</li>
+    <li><strong>Excluir histórico:</strong> botão “Limpar” na tela Histórico.</li>
+    <li><strong>Excluir vídeos:</strong> apague um ou todos na galeria da Câmera.</li>
+    <li><strong>Excluir capturas:</strong> apague as imagens de <code>Pictures/GiraMais</code> na galeria do aparelho.</li>
+    <li><strong>Excluir diagnóstico:</strong> Configurações › Dados › Apagar diagnóstico.</li>
+    <li><strong>Excluir preferências:</strong> Configurações › Dados › Gerenciar dados do app, e limpe os dados do Gira Mais no Android.</li>
+    <li><strong>Privacidade dos anúncios:</strong> Configurações › Dados › Privacidade dos anúncios, quando exigido pelo UMP, e os controles de Advertising ID do Android.</li>
+    <li><strong>Revogar consentimento:</strong> desligue o serviço de acessibilidade, revogue as permissões ou desinstale o app.</li>
+  </ul>
+
+  <h2 id="seguranca">9. Segurança</h2>
+  <ul>
+    <li>Imagens, texto e resultados do OCR são processados no aparelho pelo ML Kit e não são enviados ao Google.</li>
+    <li>A telemetria do ML Kit é criptografada em trânsito por HTTPS.</li>
+    <li>Dados extraídos, notificações e resultados ficam no aparelho e servem só para cálculos, balão, histórico e acompanhamento da gravação.</li>
+    <li>Banco de dados e preferências ficam no armazenamento interno do app, protegido pelo sandbox do Android.</li>
+    <li>O cache da assinatura usa AES-GCM com chave no Android Keystore, válido por até 24 horas. Reiniciar o aparelho ou mudar muito o relógio exige nova consulta à Play. Tokens de compra não aparecem em logs.</li>
+    <li>Capturas temporárias do OCR são descartadas após o processamento quando as capturas automáticas estão desligadas.</li>
+    <li>O backup automático está desativado para evitar cópias não autorizadas.</li>
+  </ul>
+
+  <h2 id="menores">10. Menores de idade</h2>
+  <p>O Gira Mais não é direcionado a menores de 18 anos e não coleta intencionalmente dados de menores.</p>
+
+  <h2 id="alteracoes">11. Alterações</h2>
+  <p>Mudanças nesta política serão publicadas nesta página com nova data. O uso continuado depois de uma mudança significa que você a aceita.</p>
+
+  <h2 id="contato">12. Contato</h2>
+  <p>Dúvidas sobre privacidade: <a href="mailto:rangelacme@gmail.com">rangelacme@gmail.com</a>.</p>
+  <p>Endereço desta política: <a href="https://rangelsantos.github.io/giramais-site/privacy/index.html">https://rangelsantos.github.io/giramais-site/privacy/index.html</a></p>
+</main>
+
+<footer class="end">
+  <div class="in">
+    <span>© 2026 Gira Mais</span>
+    <span><a href="../termos/index.html">Termos de uso</a> · <a href="mailto:rangelacme@gmail.com">rangelacme@gmail.com</a></span>
+  </div>
+</footer>
 </body>
 </html>

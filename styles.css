@@ -1,661 +1,133 @@
-@font-face { font-family: Overpass; src: url("./assets/fonts/overpass_regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: Overpass; src: url("./assets/fonts/overpass_extrabold.ttf") format("truetype"); font-weight: 600 900; font-display: swap; }
+/* Gira Mais · base compartilhada das propostas (marca Rodovia v2) */
+@font-face {
+  font-family: "Overpass";
+  src: url("./assets/fonts/Overpass-400-normal-226496.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Overpass Mono";
+  src: url("./assets/fonts/OverpassMono-500-normal-557513.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
 :root {
-  --asphalt-night: #1E2124;
-  --canopy-green: #282C30;
-  --glass-skin: rgba(255, 255, 255, 0.04);
-  --glass-rise: rgba(255, 255, 255, 0.07);
-  --glass-strong: rgba(255, 255, 255, 0.12);
-  --line-faint: rgba(255, 255, 255, 0.08);
-  --line-soft: rgba(255, 255, 255, 0.12);
-  --line-firm: rgba(255, 255, 255, 0.18);
-  --ink-main: #f2f2f2;
-  --ink-high: #ffffff;
-  --ink-steel: #b6bdc4;
-  --ink-soft: rgba(255, 255, 255, 0.78);
-  --ink-dim: rgba(255, 255, 255, 0.58);
-  --ink-muted: rgba(255, 255, 255, 0.38);
-  --brand-blue: #1553A6;
-  --emerald: var(--brand-blue);
-  --emerald-soft: #8FB8F0;
-  --emerald-deep: #1553A6;
-  --signal-green: #4caf50;
-  --signal-amber: #ffc107;
-  --signal-amber-deep: #f57f17;
-  --signal-red: #f44336;
-  --pin-blue: #536dfe;
-  --shadow-deep: 0 26px 90px rgba(0, 0, 0, 0.34);
-  --shadow-soft: 0 12px 40px rgba(0, 0, 0, 0.22);
-  --radius-xl: 16px;
-  --radius-lg: 12px;
-  --radius-md: 16px;
-  --radius-sm: 12px;
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.5rem;
-  --space-6: 2rem;
-  --space-7: 3rem;
-  --space-8: 4.5rem;
-  --shell: min(1180px, calc(100vw - 2rem));
+  --ground: #1e2124;
+  --raised: #282c30;
+  --shoulder: #3a3f45;
+  --lane: #15181b;
+  --night: #111315;
+  --paper: #f4f4f2;
+  --text: #f4f4f2;
+  --text-2: #b9bec4;
+  --muted: #8b9198;
+  --blue: #1553a6;
+  --blue-ink: #8fb8f0;
+  --green: #00764b;
+  --green-deep: #005a39;
+  --yellow: #f5c518;
+  --red: #c8102e;
+  --sem-green: #5bd08a;
+  --sem-yellow: #ffd24d;
+  --sem-red: #ff7062;
+  --ink: #121212;
+  --radius: 14px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --shell: min(1180px, 100% - 40px);
+  color-scheme: dark;
 }
 
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
   margin: 0;
-  min-height: 100vh;
-  color: var(--ink-main);
-  font-family: "Overpass", sans-serif;
-  background: var(--asphalt-night);
-}
-
-body::after { content: none; }
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-p,
-li {
-  color: var(--ink-soft);
-  line-height: 1.7;
-}
-
-code {
-  padding: 0.16rem 0.42rem;
-  border: 1px solid var(--line-soft);
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.05);
-  color: var(--ink-high);
-  font-family: "Consolas", "SFMono-Regular", monospace;
-  font-size: 0.92em;
-}
-
-h1,
-h2,
-h3,
-strong {
-  color: var(--ink-high);
-}
-
-h1,
-h2,
-h3,
-p,
-ul {
-  margin-top: 0;
-}
-
-ul {
-  margin-bottom: 0;
-  padding-left: 1.1rem;
-}
-
-.site-shell {
-  width: var(--shell);
-  margin: 0 auto;
-}
-
-.page-glow { display: none; }
-
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-
-  background: #1E2124;
-  border-bottom: 1px solid var(--line-faint);
-}
-
-.header-row,
-.footer-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-4);
-}
-
-.header-row {
-  padding: 1rem 0;
-}
-
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.9rem;
-}
-
-.brand-logo {
-  width: 2.85rem;
-  height: 2.85rem;
-  border-radius: 16px;
-  box-shadow: none;
-}
-
-.brand strong,
-.brand small {
-  display: block;
-}
-
-.brand strong {
-  font-size: 1rem;
-  letter-spacing: 0.03em;
-}
-
-.brand small {
-  font-size: 0.82rem;
-  color: var(--ink-dim);
-}
-
-.main-nav {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
-
-.main-nav a,
-.footer-links a {
-  color: var(--ink-dim);
-  transition: color 160ms ease, transform 160ms ease;
-}
-
-.main-nav a:hover,
-.footer-links a:hover,
-.brand:hover strong {
-  color: var(--ink-high);
-}
-
-.section-gap {
-  padding: var(--space-8) 0;
-}
-
-.hero {
-  padding-top: calc(var(--space-8) + 1rem);
-}
-
-.hero-grid,
-.workflow-layout,
-.privacy-banner,
-.policy-hero {
-  display: grid;
-  gap: var(--space-6);
-}
-
-.hero-grid {
-  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
-  align-items: center;
-}
-
-.hero-copy h1,
-.policy-hero h1 {
-  max-width: 12ch;
-  font-size: clamp(2.8rem, 6vw, 5.5rem);
-  line-height: 0.98;
-  letter-spacing: -0.03em;
-  margin-bottom: 1.1rem;
-}
-
-.hero-brandline {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.85rem;
-  margin-bottom: 1rem;
-  padding: 0.55rem 0.75rem 0.55rem 0.55rem;
-  border-radius: 8px;
-  border: 1px solid var(--line-soft);
-  background: rgba(255, 255, 255, 0.035);
-  color: var(--ink-dim);
-}
-
-.hero-logo {
-  width: 2.4rem;
-  height: 2.4rem;
-  border-radius: 14px;
-  flex: 0 0 auto;
-}
-
-.hero-text,
-.section-heading p,
-.policy-hero p {
-  max-width: 62ch;
-  font-size: 1.05rem;
-}
-
-.eyebrow,
-.panel-label,
-.feature-tag,
-.workflow-index,
-.status-pill {
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  font-size: 0.76rem;
-  font-weight: 700;
-}
-
-.eyebrow {
-  color: var(--emerald-soft);
-  margin-bottom: 0.85rem;
-}
-
-.hero-chips,
-.hero-actions,
-.privacy-actions,
-.policy-grid,
-.feature-grid,
-.workflow-grid,
-.metric-grid {
-  display: flex;
-  gap: 0.9rem;
-}
-
-.hero-chips,
-.policy-hero .hero-chips {
-  flex-wrap: wrap;
-  margin: 1.5rem 0 2rem;
-}
-
-.hero-actions,
-.privacy-actions {
-  flex-wrap: wrap;
-}
-
-.chip,
-.status-pill {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.2rem;
-  padding: 0.55rem 0.9rem;
-  border-radius: 8px;
-  border: 1px solid var(--line-soft);
-  background: rgba(255, 255, 255, 0.03);
-  color: var(--ink-soft);
-}
-
-.chip-emerald,
-.status-green {
-  border-color: rgba(21, 83, 166, 0.5);
-  background: rgba(21, 83, 166, 0.22);
-  color: var(--ink-high);
-}
-
-.button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 3.2rem;
-  padding: 0.9rem 1.3rem;
-  border-radius: 8px;
-  border: 1px solid transparent;
-  font-weight: 600;
-  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
-}
-
-.button:hover {
-  transform: translateY(-1px);
-}
-
-.button-primary {
-  background: var(--emerald);
-  color: var(--ink-high);
-  box-shadow: inset 0 0 0 3px #1553A6, inset 0 0 0 4px #FFFFFF;
-}
-
-.button-secondary {
-  background: rgba(255, 255, 255, 0.03);
-  border-color: var(--line-soft);
-  color: var(--ink-main);
-}
-
-.surface-card,
-.policy-item,
-.contact-card {
-  border: 1px solid var(--line-faint);
-  border-radius: var(--radius-lg);
-  background: #282C30;
-  box-shadow: none;
-}
-
-.surface-card {
-  padding: clamp(1.3rem, 2.4vw, 2rem);
-}
-
-.offer-panel {
-  position: relative;
-  overflow: hidden;
-}
-
-.offer-panel::before,
-.policy-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0 auto auto 0;
-  width: 100%;
-  height: 3px;
-  background: linear-gradient(90deg, transparent 0%, var(--brand-blue) 50%, transparent 100%);
-  opacity: 0.92;
-}
-
-.panel-head,
-.offer-route,
-.panel-footer,
-.privacy-banner,
-.contact-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.panel-head h2,
-.privacy-banner h2,
-.section-heading h2,
-.policy-section h2 {
-  font-size: clamp(1.5rem, 3vw, 2.4rem);
-  line-height: 1.08;
-  letter-spacing: -0.03em;
-  margin-bottom: 0.6rem;
-}
-
-.panel-label {
-  color: var(--ink-muted);
-  margin-bottom: 0.5rem;
-}
-
-.offer-route {
-  padding: 0.95rem 0;
-  border-bottom: 1px solid var(--line-faint);
-  justify-content: flex-start;
-}
-
-.offer-route-destination {
-  border-bottom: 0;
-}
-
-.route-dot,
-.signal {
-  width: 0.78rem;
-  height: 0.78rem;
-  flex: 0 0 auto;
-  border-radius: 8px;
-}
-
-.route-origin,
-.signal-green {
-  background: var(--signal-green);
-  box-shadow: 0 0 0 7px rgba(76, 175, 80, 0.12);
-}
-
-.route-destination,
-.signal-red {
-  background: var(--signal-red);
-  box-shadow: 0 0 0 7px rgba(244, 67, 54, 0.1);
-}
-
-.signal-amber {
-  background: var(--signal-amber);
-  box-shadow: 0 0 0 7px rgba(255, 193, 7, 0.1);
-}
-
-.metric-grid,
-.feature-grid,
-.workflow-grid,
-.policy-grid {
-  flex-wrap: wrap;
-}
-
-.metric-grid {
-  margin: 1.6rem 0;
-}
-
-.metric-card,
-.feature-card,
-.workflow-card,
-.policy-item {
-  flex: 1 1 220px;
-}
-
-.metric-card {
-  min-height: 8rem;
-  padding: 1.2rem;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--line-faint);
-  background: rgba(255, 255, 255, 0.025);
-}
-
-.metric-card strong {
-  display: block;
-  margin: 0.7rem 0 0.25rem;
-  font-size: 1.55rem;
-}
-
-.metric-card span:last-child,
-.panel-footer,
-.feature-card p,
-.workflow-card p,
-.policy-note {
-  color: var(--ink-dim);
-}
-
-.panel-footer {
-  flex-wrap: wrap;
-  justify-content: flex-start;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line-faint);
-  font-size: 0.92rem;
-}
-
-.section-heading {
-  margin-bottom: var(--space-6);
-}
-
-.compact-heading {
-  margin-bottom: 0;
-}
-
-.feature-card,
-.workflow-card,
-.policy-item {
-  position: relative;
-  overflow: hidden;
-}
-
-.feature-card::after,
-.workflow-card::after,
-.policy-item::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
-}
-
-.feature-tag {
-  display: inline-flex;
-  margin-bottom: 1rem;
-  color: var(--ink-dim);
-}
-
-.workflow-layout {
-  grid-template-columns: 0.6fr 1.4fr;
-  align-items: start;
-}
-
-.workflow-card,
-.policy-item {
-  padding: 1.3rem;
-}
-
-.workflow-index {
-  display: inline-flex;
-  margin-bottom: 1rem;
-  color: var(--emerald-soft);
-}
-
-.privacy-banner {
-  grid-template-columns: minmax(0, 1.2fr) auto;
-  align-items: center;
-}
-
-.site-footer {
-  padding: 1.5rem 0 2.4rem;
-  border-top: 1px solid var(--line-faint);
-  background: rgba(0, 0, 0, 0.16);
-}
-
-.site-footer p,
-.footer-links {
+  background: var(--ground);
+  color: var(--text);
+  font-family: "Overpass", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+h1, h2, h3 { margin: 0; line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+ul { margin: 0; padding: 0; list-style: none; }
+.shell { width: var(--shell); margin-inline: auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 3px solid var(--sem-yellow); outline-offset: 3px; border-radius: 6px; }
+.ico { width: 1em; height: 1em; fill: currentColor; flex: none; }
+
+/* Faixa de pista: tracejado branco do próprio app */
+.lane-dash {
+  height: 4px;
+  background: repeating-linear-gradient(90deg, rgba(244,244,242,.9) 0 26px, transparent 26px 44px);
+  border: 0;
   margin: 0;
 }
 
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 1rem;
+/* Cabeçalho mínimo */
+.top {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding-block: 18px;
+}
+.brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 800; font-size: 1.25rem; letter-spacing: -0.01em; }
+.brand img { width: 40px; height: 40px; border-radius: 9px; }
+.top nav { display: flex; align-items: center; gap: 6px; }
+.top nav a { text-decoration: none; color: var(--text-2); font-weight: 600; font-size: .95rem; padding: 10px 12px; border-radius: 10px; }
+.top nav a:hover { color: var(--text); background: rgba(255,255,255,.06); }
+
+/* Botão-placa: mesmo desenho do "Iniciar Monitoramento" (verde, orla branca interna) */
+.btn-plate {
+  --plate: var(--green);
+  display: inline-flex; align-items: center; justify-content: space-between; gap: 22px;
+  min-height: 64px; padding: 0 22px 0 26px;
+  background: var(--plate);
+  color: #fff; text-decoration: none;
+  font-weight: 800; font-size: 1.2rem; letter-spacing: -0.005em;
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 5px var(--plate), inset 0 0 0 8px #fff, 0 10px 24px -12px rgba(0,0,0,.6);
+  transition: transform .25s var(--ease), filter .25s var(--ease);
+}
+.btn-plate .ico { width: 30px; height: 30px; transition: transform .35s var(--ease); }
+.btn-plate:hover { filter: brightness(1.08); }
+.btn-plate:hover .ico { transform: translateX(4px); }
+.btn-plate:active { transform: translateY(1px); }
+.btn-plate.blue { --plate: var(--blue); }
+.btn-plate.small { min-height: 48px; font-size: 1rem; padding: 0 16px 0 18px; gap: 12px; border-radius: 12px; box-shadow: inset 0 0 0 4px var(--plate), inset 0 0 0 6px #fff; }
+.btn-plate.small .ico { width: 22px; height: 22px; }
+.btn-plate small { display: block; font-weight: 600; font-size: .78rem; opacity: .85; letter-spacing: .02em; }
+
+/* Selo PRO: placa azul pequena */
+.pro-tag {
+  display: inline-flex; align-items: center;
+  background: var(--blue); color: #fff;
+  font: 800 .72rem/1 "Overpass", sans-serif; letter-spacing: .08em;
+  padding: 6px 8px 4px; border-radius: 6px;
+  box-shadow: inset 0 0 0 2px var(--blue), inset 0 0 0 3.5px #fff;
+  vertical-align: middle;
 }
 
-.policy-page {
-  padding-top: calc(var(--space-8) + 1rem);
-}
-
-.policy-stack {
-  display: grid;
-  gap: 1.25rem;
-}
-
-.policy-hero,
-.policy-nav,
-.policy-section {
+/* Moldura de aparelho para capturas reais (a interface não é retocada) */
+.phone {
   position: relative;
-  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 1080 / 2340;
+  padding: 3.2%;
+  background: #0b0c0d;
+  border-radius: 13% / 6%;
+  box-shadow: 0 0 0 1.5px #34393f, 0 40px 80px -30px rgba(0,0,0,.75), 0 18px 30px -18px rgba(0,0,0,.6);
 }
+.phone img { width: 100%; height: 100%; object-fit: cover; border-radius: 10.5% / 4.9%; }
 
-.policy-hero {
-  align-items: end;
-}
-
-.policy-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.9rem;
-  padding: 1rem 1.1rem;
-  border: 1px solid var(--line-faint);
-  border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.03);
-}
-
-.policy-nav a {
-  color: var(--ink-dim);
-}
-
-.policy-nav a:hover {
-  color: var(--ink-high);
-}
-
-.policy-section {
-  scroll-margin-top: 10rem;
-  padding: 1.5rem;
-}
-
-.policy-grid.two-up .policy-item {
-  flex-basis: calc(50% - 0.45rem);
-}
-
-.policy-grid.three-up .policy-item {
-  flex-basis: calc(33.333% - 0.6rem);
-}
-
-.policy-list li + li {
-  margin-top: 0.7rem;
-}
-
-.contact-card {
-  justify-content: flex-start;
-  flex-direction: column;
-  align-items: flex-start;
-  margin-top: 1rem;
-  padding: 1.25rem;
-}
-
-.contact-card a {
-  color: var(--emerald-soft);
-}
-
-@media (max-width: 980px) {
-  .hero-grid,
-  .workflow-layout,
-  .privacy-banner,
-  .policy-hero {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-copy h1,
-  .policy-hero h1 {
-    max-width: 14ch;
-  }
-
-  .policy-grid.two-up .policy-item,
-  .policy-grid.three-up .policy-item {
-    flex-basis: 100%;
-  }
-}
-
-@media (max-width: 720px) {
-  .header-row,
-  .footer-row,
-  .main-nav,
-  .hero-actions,
-  .privacy-actions,
-  .panel-head,
-  .site-footer {
-    align-items: flex-start;
-  }
-
-  .header-row,
-  .footer-row,
-  .panel-head,
-  .privacy-banner,
-  .offer-route,
-  .panel-footer {
-    flex-direction: column;
-  }
-
-  .main-nav,
-  .footer-links {
-    justify-content: flex-start;
-  }
-
-  .section-gap {
-    padding: 3.4rem 0;
-  }
-
-  .hero {
-    padding-top: 4.25rem;
-  }
-}
-
-/* Marca Rodovia v2: aplicações reais, sem moldura no ícone. */
-.hero-wordmark { width: min(100%, 400px); height: auto; margin: 0 0 24px; }
-.app-preview { margin: 0; justify-self: center; max-width: 310px; }
-.app-preview img { display: block; width: 100%; height: auto; border: 1px solid #3A3F45; border-radius: 12px; }
-.app-preview figcaption { margin-top: 16px; font-size: .85rem; color: #B9BEC4; text-align: center; }
-.screens-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 24px; }
-.screens-grid figure { margin: 0; min-width: 0; }
-.screens-grid img { display: block; width: 100%; height: auto; border: 1px solid #3A3F45; border-radius: 10px; }
-.screens-grid figcaption { margin-top: 16px; font-weight: 700; }
-.screens-grid figcaption span { display: block; color: #8FB8F0; font-size: .85rem; }
-.section-heading { max-width: 72ch; }
-a:focus-visible { outline: 3px solid #F5C518; outline-offset: 5px; }
-.main-nav a { display: inline-flex; align-items: center; min-height: 44px; }
-@media (max-width: 980px) { .screens-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .hero-grid { grid-template-columns: minmax(0,1fr) minmax(230px,.7fr); } }
-@media (max-width: 720px) { .hero-grid { grid-template-columns: 1fr; } .screens-grid { gap: 18px; } .app-preview { width: 270px; } .hero { padding-top: 2.5rem; } .hero-wordmark { max-width: 310px; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+/* Rodapé comum */
+.foot { padding-block: 40px 56px; color: var(--muted); font-size: .92rem; }
+.foot .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding-top: 28px; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.foot a { color: var(--text-2); text-decoration: none; font-weight: 600; padding-block: 8px; }
+.foot a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.top nav a.btn-plate { color: #fff; padding: 0 16px 0 18px; }
+.top nav a.btn-plate:hover { background: var(--plate); }

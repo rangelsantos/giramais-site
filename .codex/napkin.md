@@ -8,7 +8,7 @@
 
 ## Execution and Validation (Highest Priority)
 1. **[2026-05-28] Publish only static root files**
-   Do instead: keep GitHub Pages artifact limited to `index.html`, `privacy/`, `assets/`, `styles.css`, `robots.txt`, `site.webmanifest`, `.nojekyll`, and `404.html`.
+   Do instead: keep GitHub Pages artifact limited to `index.html`, `privacy/`, `termos/`, `assets/`, `styles.css`, `robots.txt`, `site.webmanifest`, `.nojekyll`, and `404.html`.
 
 ## Shell and Command Reliability
 1. **[2026-05-28] Logo assets derive from source PNG**

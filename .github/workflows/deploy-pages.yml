@@ -31,6 +31,7 @@ jobs:
           cp index.html styles.css robots.txt site.webmanifest .nojekyll 404.html dist/
           cp -R assets dist/assets
           cp -R privacy dist/privacy
+          cp -R termos dist/termos
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

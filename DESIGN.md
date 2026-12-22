@@ -1,7 +1,9 @@
 # Identidade Rodovia
 
-Marca v2 aprovada: azul de placa #1553A6, carro centralizado entre curvas, Overpass local. Assinatura com borda branca nos espaços controlados; favicons e avatares sem borda. Fundo asfalto #1E2124. Cor funcional da interface Android preservada nas capturas.
+Marca v2: azul de placa #1553A6, verde do app #00764B, asfalto #1E2124, Overpass local. Favicons e avatares sem borda.
 
-`assets/screens/` contém conversões WebP sem perdas de capturas reais do Galaxy A55. Não reconstruir nem retocar a interface; atualizar a partir do aplicativo. Originais e compositor em `../output/gira-mais-marca-rodovia-v2/`. Cinco peças Play em `../ImagensApp/`.
+- `index.html` + `styles.css`: página única, um aparelho com abas das telas e a tabela Grátis × Pro. Pouco texto, sem promessas e sem citar ou mostrar marcas de apps de terceiros.
+- `privacy/` e `termos/` + `assets/doc.css`: documentos simples, sem decoração.
+- Pro, nomes oficiais: Leituras sem limite, Sem anúncios, Histórico, Cálculo de lucratividade, Balão customizável, Câmera veicular.
 
-Verificação em 7/11/2026: Chrome, 390×844 e 1440×1000; todas as imagens carregam, sem overflow horizontal nem erros/avisos no console. Política conferida em largura móvel. Alterações locais; publicação remota pendente.
+`assets/screens/`: capturas do app com dados de demonstração; não retocar a interface do Gira Mais. `oferta-balao.webp` é uma captura real de oferta com dados fictícios e marcas removidas, com o balão real por cima. Fontes e propostas em `../redesign-giramais/site-novo/`.
