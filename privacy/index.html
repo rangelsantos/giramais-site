@@ -33,7 +33,7 @@
 
 <main>
   <h1>Política de Privacidade</h1>
-  <p class="meta">Versão 2026-12-22 - Última atualização: 22 de dezembro de 2026</p>
+  <p class="meta">Versão 2026-12-22.2 - Última atualização: 22 de dezembro de 2026</p>
 
   <section class="summary" aria-labelledby="resumo">
     <h2 id="resumo">Em resumo</h2>
@@ -89,7 +89,7 @@
   <p>Valores que você informa para calcular custo por km e lucro. Ficam nas preferências locais do app.</p>
 
   <h3>Câmera: vídeos e catálogo</h3>
-  <p>Vídeos gravados ficam em <code>Movies/GiraMais</code>, com limpeza conforme a retenção escolhida. Um catálogo local (<code>camera_recordings.db</code>) guarda identificador, endereço local, nome, tamanho, duração e horários de cada vídeo, para listar, validar, excluir e aplicar a retenção.</p>
+  <p>Vídeos gravados ficam em <code>Movies/GiraMais</code> até você apagar. Um catálogo local (<code>camera_recordings.db</code>) guarda identificador, endereço local, nome, tamanho, duração e horários de cada vídeo, para listar, validar e excluir.</p>
 
   <h3>Preferências do app</h3>
   <p>Balão, monitoramento, filtros do histórico, lucratividade e câmera. Ficam no armazenamento interno do app, protegido pelo sandbox do Android.</p>
@@ -158,14 +158,14 @@
     </tbody>
   </table>
   <p>O app pode oferecer um atalho para a tela de otimização de bateria do Android. É opcional: a câmera funciona sem a isenção, com aviso de que o sistema pode interromper a gravação em segundo plano e instruções para aplicar ou desfazer.</p>
-  <p>Antes do primeiro pedido de CAMERA ou RECORD_AUDIO, o app mostra um aviso separado e pede sua confirmação. Ele informa gravação em segundo plano, destino local, retenção, exclusão, notificação persistente, controle para parar e compartilhamento só por sua iniciativa. A confirmação é versionada e volta a ser pedida se a finalidade mudar.</p>
+  <p>Antes do primeiro pedido de CAMERA ou RECORD_AUDIO, o app mostra um aviso separado e pede sua confirmação. Ele informa gravação em segundo plano, destino local, tempo de guarda, exclusão, notificação persistente, controle para parar e compartilhamento só por sua iniciativa. A confirmação é versionada e volta a ser pedida se a finalidade ou o tempo de guarda mudar.</p>
 
   <h2 id="retencao">6. Armazenamento e retenção</h2>
   <ul>
     <li><strong>Histórico:</strong> até 500 registros no banco local, com valor, distância, tempo, nota, endereços exibidos e lucro calculado (quando ativado). Os mais antigos são excluídos automaticamente.</li>
-    <li><strong>Catálogo da Câmera:</strong> metadados dos vídeos gravados pelo app (endereço local, nome, tamanho, duração, horários e sessão), em banco local. Listagem, reprodução, exclusão e retenção usam só esses registros.</li>
+    <li><strong>Catálogo da Câmera:</strong> metadados dos vídeos gravados pelo app (endereço local, nome, tamanho, duração, horários e sessão), em banco local. Listagem, reprodução e exclusão usam só esses registros.</li>
     <li><strong>Logs de diagnóstico:</strong> três conjuntos (leitura de ofertas, Câmera e execução geral), cada um com um arquivo ativo e até 5 arquivos rotativos de cerca de 2 MiB (cerca de 36 MiB no total), mais até 3 registros de travamento (ANR) de até 512 KiB. Os mais antigos são removidos na rotação e tudo fica no armazenamento interno do app. “Enviar diagnóstico” gera um zip temporário com esses logs e um resumo do aparelho e abre o menu de compartilhamento do Android; você escolhe o destino.</li>
-    <li><strong>Vídeos da Câmera:</strong> em <code>Movies/GiraMais</code>, com retenção de 7, 15 ou 30 dias, ou manual. A limpeza acontece quando o app volta à tela.</li>
+    <li><strong>Vídeos da Câmera:</strong> em <code>Movies/GiraMais</code>, até você apagar. O app não os remove automaticamente. Até a versão 1.0.21, a exclusão seguia o prazo escolhido no app (7, 15 ou 30 dias, ou manual).</li>
     <li><strong>Capturas automáticas:</strong> em <code>Pictures/GiraMais</code>, só se você ativar a opção. Não são removidas automaticamente.</li>
     <li><strong>Preferências:</strong> balão, áreas de risco, monitoramento, filtros, lucratividade, câmera e versão dos avisos aceitos. Removidas ao limpar os dados do app.</li>
     <li><strong>Assinatura Pro:</strong> a Google Play gerencia compra, renovação, cancelamento e restauração. O app guarda só o cache local criptografado, válido por até 24 horas offline. Limpar os dados remove esse cache; a compra pode ser restaurada pela Play.</li>

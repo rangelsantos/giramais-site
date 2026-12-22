@@ -16,7 +16,7 @@
 
 ## Domain Behavior Guardrails
 1. **[2026-05-28] Public privacy text must match app behavior**
-   Do instead: keep accessibility, OCR fallback, local-only processing, and dashcam retention language aligned with `giramais/` code and docs.
+   Do instead: keep accessibility, OCR fallback, local-only processing, and dashcam storage language (videos stay until the user deletes them) aligned with `giramais/` code and docs.
 2. **[2026-06-02] Public site copy must stay offer-neutral**
    Do instead: on `giramais-site/`, prefer `oferta`, `apps monitorados`, and `usuario` wording over `corrida` or `motorista` when text should cover both ride and delivery flows.
 
