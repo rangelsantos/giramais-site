@@ -80,9 +80,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .top nav a { text-decoration: none; color: var(--text-2); font-weight: 600; font-size: .95rem; padding: 10px 12px; border-radius: 10px; }
 .top nav a:hover { color: var(--text); background: rgba(255,255,255,.06); }
 
-/* Botão-placa: mesmo desenho do "Iniciar Monitoramento" (verde, orla branca interna) */
+/* Botão-placa: mesmo desenho do "Iniciar Monitoramento", no azul da marca, com orla branca interna */
 .btn-plate {
-  --plate: var(--green);
+  --plate: var(--blue);
   display: inline-flex; align-items: center; justify-content: space-between; gap: 22px;
   min-height: 64px; padding: 0 22px 0 26px;
   background: var(--plate);
@@ -96,7 +96,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .btn-plate:hover { filter: brightness(1.08); }
 .btn-plate:hover .ico { transform: translateX(4px); }
 .btn-plate:active { transform: translateY(1px); }
-.btn-plate.blue { --plate: var(--blue); }
 .btn-plate.small { min-height: 48px; font-size: 1rem; padding: 0 16px 0 18px; gap: 12px; border-radius: 12px; box-shadow: inset 0 0 0 4px var(--plate), inset 0 0 0 6px #fff; }
 .btn-plate.small .ico { width: 22px; height: 22px; }
 .btn-plate small { display: block; font-weight: 600; font-size: .78rem; opacity: .85; letter-spacing: .02em; }

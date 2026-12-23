@@ -17,8 +17,8 @@
 ## Domain Behavior Guardrails
 1. **[2026-05-28] Public privacy text must match app behavior**
    Do instead: keep accessibility, OCR fallback, local-only processing, and dashcam storage language (videos stay until the user deletes them) aligned with `giramais/` code and docs.
-2. **[2026-06-02] Public site copy must stay offer-neutral**
-   Do instead: on `giramais-site/`, prefer `oferta`, `apps monitorados`, and `usuario` wording over `corrida` or `motorista` when text should cover both ride and delivery flows.
+2. **[2026-12-23] Home page says "corrida", legal pages keep "oferta"**
+   Do instead: on the home page use `corrida` (user decision, replaces the offer-neutral rule); in `privacy/` and `termos/` keep `oferta` and `apps monitorados`.
 
 ## User Directives
 1. **[2026-05-28] Site mirrors Gira Mais Emerald identity**

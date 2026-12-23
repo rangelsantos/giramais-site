@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gira Mais - Vale a pena? Veja no balão.</title>
-  <meta name="description" content="O Gira Mais mostra R$/km, R$/h e nota de cada oferta num balão por cima do app.">
+  <meta name="description" content="O Gira Mais mostra R$/km, R$/h e nota de cada corrida num balão por cima do app.">
   <meta name="theme-color" content="#1e2124">
   <link rel="canonical" href="https://rangelsantos.github.io/giramais-site/">
   <meta property="og:title" content="Gira Mais - Vale a pena? Veja no balão.">
-  <meta property="og:description" content="O Gira Mais mostra R$/km, R$/h e nota de cada oferta num balão por cima do app.">
+  <meta property="og:description" content="O Gira Mais mostra R$/km, R$/h e nota de cada corrida num balão por cima do app.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rangelsantos.github.io/giramais-site/">
   <meta property="og:image" content="https://rangelsantos.github.io/giramais-site/assets/og-image.png">
@@ -31,7 +31,7 @@
     }
     .stage > * { min-width: 0; }
     .pitch h1 { font-size: clamp(2.8rem, 4.4vw, 4.4rem); font-weight: 900; }
-    .pitch h1 span { display: block; color: var(--sem-green); }
+    .pitch h1 span { display: block; color: var(--blue); }
     .pitch .lead { margin-top: 20px; font-size: 1.25rem; color: var(--text-2); max-width: 32ch; }
     .pitch .btn-plate { margin-top: 32px; }
 
@@ -155,11 +155,11 @@
     <div class="device">
       <div class="phone" id="tela" role="tabpanel" aria-live="polite">
         <div class="screens">
-          <img class="on" data-k="balao" src="./assets/screens/oferta-balao.webp" width="1080" height="2340" alt="Exemplo de oferta de R$ 12,28 com o balão do Gira Mais por cima: 2.01 R$/km, 43.34 R$/h, nota 5.00, lucro R$ 7.90 e aviso de Área de Risco" fetchpriority="high">
+          <img class="on" data-k="balao" src="./assets/screens/oferta-balao.webp" width="1080" height="2340" alt="Exemplo de corrida de R$ 12,28 com o balão do Gira Mais por cima: 2.01 R$/km, 43.34 R$/h, nota 5.00, lucro R$ 7.90 e aviso de Área de Risco" fetchpriority="high">
           <img data-k="inicio" src="./assets/screens/inicio.webp" width="1080" height="2340" loading="lazy" alt="Tela inicial: Iniciar Monitoramento e médias de R$/km e R$/h">
           <img data-k="lucro" src="./assets/screens/lucratividade.webp" width="1080" height="2340" loading="lazy" alt="Lucratividade: custo total de R$ 0.66 por km">
           <img data-k="areas" src="./assets/screens/areas-de-risco.webp" width="1080" height="2340" loading="lazy" alt="Áreas de risco cadastradas com aviso no balão ligado">
-          <img data-k="historico" src="./assets/screens/historico.webp" width="1080" height="2340" loading="lazy" alt="Histórico com resumo de 25 ofertas e cartões com lucro">
+          <img data-k="historico" src="./assets/screens/historico.webp" width="1080" height="2340" loading="lazy" alt="Histórico com resumo de 25 corridas e cartões com lucro">
           <img data-k="camera" src="./assets/screens/camera.webp" width="1080" height="2340" loading="lazy" alt="Câmera com status da gravação e botão Iniciar Gravação">
         </div>
       </div>
@@ -171,7 +171,7 @@
         <button class="tab" role="tab" aria-selected="false" aria-controls="tela" data-k="inicio" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg>Início<span></span><span class="say">Um toque.</span><span class="meter"><i></i></span></button>
         <button class="tab" role="tab" aria-selected="false" aria-controls="tela" data-k="lucro" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-fuel"/></svg>Lucratividade<span class="pro-tag">PRO</span><span class="say">Ganho menos custo.</span><span class="meter"><i></i></span></button>
         <button class="tab" role="tab" aria-selected="false" aria-controls="tela" data-k="areas" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-warn"/></svg>Área de risco<span></span><span class="say">Avisa antes.</span><span class="meter"><i></i></span></button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="tela" data-k="historico" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-history"/></svg>Histórico<span class="pro-tag">PRO</span><span class="say">Oferta por oferta.</span><span class="meter"><i></i></span></button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="tela" data-k="historico" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-history"/></svg>Histórico<span class="pro-tag">PRO</span><span class="say">Corrida por corrida.</span><span class="meter"><i></i></span></button>
         <button class="tab" role="tab" aria-selected="false" aria-controls="tela" data-k="camera" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-cam"/></svg>Câmera<span class="pro-tag">PRO</span><span class="say">Tudo gravado.</span><span class="meter"><i></i></span></button>
       </div>
       <p class="caption" id="caption">Bateu o olho, decidiu.</p>
@@ -212,7 +212,7 @@
 <footer class="shell foot">
   <hr class="lane-dash">
   <div class="row">
-    <span>© 2026 Gira Mais - Android 8 ou superior - Ofertas lidas no próprio aparelho</span>
+    <span>© 2026 Gira Mais - Android 8 ou superior - Corridas lidas no próprio aparelho</span>
     <nav aria-label="Rodapé">
       <a href="./termos/index.html">Termos de uso</a>
       <a href="./privacy/index.html">Privacidade</a>
