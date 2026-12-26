@@ -33,7 +33,7 @@
 
 <main>
   <h1>Política de Privacidade</h1>
-  <p class="meta">Versão 2026-12-22.2 - Última atualização: 22 de dezembro de 2026</p>
+  <p class="meta">Versão 2026-12-26 - Última atualização: 26 de dezembro de 2026</p>
 
   <section class="summary" aria-labelledby="resumo">
     <h2 id="resumo">Em resumo</h2>
@@ -85,8 +85,8 @@
   <h3>Métricas das ofertas</h3>
   <p>Valor, distância, tempo, nota e lucro calculado, exibidos no balão, na notificação e no histórico. Banco local, com no máximo 500 registros; os mais antigos são removidos.</p>
 
-  <h3>Custos de lucratividade</h3>
-  <p>Valores que você informa para calcular custo por km e lucro. Ficam nas preferências locais do app.</p>
+  <h3>Custos de lucratividade e taxa da plataforma</h3>
+  <p>Valores que você informa para calcular custo por km e lucro: custos do carro, km por mês e, se você usar, o modo de cálculo, o período, a taxa e o ganho do plano da plataforma. Ficam nas preferências locais do app e não são enviados.</p>
 
   <h3>Câmera: vídeos e catálogo</h3>
   <p>Vídeos gravados ficam em <code>Movies/GiraMais</code> até você apagar. Um catálogo local (<code>camera_recordings.db</code>) guarda identificador, endereço local, nome, tamanho, duração e horários de cada vídeo, para listar, validar e excluir.</p>
@@ -167,7 +167,7 @@
     <li><strong>Logs de diagnóstico:</strong> três conjuntos (leitura de ofertas, Câmera e execução geral), cada um com um arquivo ativo e até 5 arquivos rotativos de cerca de 2 MiB (cerca de 36 MiB no total), mais até 3 registros de travamento (ANR) de até 512 KiB. Os mais antigos são removidos na rotação e tudo fica no armazenamento interno do app. “Enviar diagnóstico” gera um zip temporário com esses logs e um resumo do aparelho e abre o menu de compartilhamento do Android; você escolhe o destino.</li>
     <li><strong>Vídeos da Câmera:</strong> em <code>Movies/GiraMais</code>, até você apagar. O app não os remove automaticamente. Até a versão 1.0.21, a exclusão seguia o prazo escolhido no app (7, 15 ou 30 dias, ou manual).</li>
     <li><strong>Capturas automáticas:</strong> em <code>Pictures/GiraMais</code>, só se você ativar a opção. Não são removidas automaticamente.</li>
-    <li><strong>Preferências:</strong> balão, áreas de risco, monitoramento, filtros, lucratividade, câmera e versão dos avisos aceitos. Removidas ao limpar os dados do app.</li>
+    <li><strong>Preferências:</strong> balão, áreas de risco, monitoramento, filtros, lucratividade (custos e taxa da plataforma), câmera e versão dos avisos aceitos. Removidas ao limpar os dados do app.</li>
     <li><strong>Assinatura Pro:</strong> a Google Play gerencia compra, renovação, cancelamento e restauração. O app guarda só o cache local criptografado, válido por até 24 horas offline. Limpar os dados remove esse cache; a compra pode ser restaurada pela Play.</li>
     <li><strong>Telemetria do ML Kit:</strong> retenção definida pelo fornecedor. O identificador é ligado à instalação e não foi feito para identificar uma pessoa ou aparelho físico.</li>
     <li><strong>Backup:</strong> o app não participa do backup do Google Drive. Os dados não passam para outro aparelho por backup automático.</li>
@@ -186,7 +186,7 @@
   <h2 id="direitos">8. Seus direitos (LGPD)</h2>
   <ul>
     <li><strong>Acessar:</strong> veja os dados no Histórico do app.</li>
-    <li><strong>Corrigir:</strong> não se aplica ao histórico, que registra o que foi lido automaticamente.</li>
+    <li><strong>Corrigir:</strong> mude custos e taxa em Configurações › Lucratividade. Não se aplica ao histórico, que registra o que foi lido automaticamente.</li>
     <li><strong>Excluir histórico:</strong> botão “Limpar” na tela Histórico.</li>
     <li><strong>Excluir vídeos:</strong> apague um ou todos na galeria da Câmera.</li>
     <li><strong>Excluir capturas:</strong> apague as imagens de <code>Pictures/GiraMais</code> na galeria do aparelho.</li>
