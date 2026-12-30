@@ -34,7 +34,7 @@
 
 <main>
   <h1>Política de Privacidade</h1>
-  <p class="meta">Versão 2026-12-27 - Última atualização: 27 de dezembro de 2026</p>
+  <p class="meta">Versão 2026-12-30 - Última atualização: 30 de dezembro de 2026</p>
 
   <section class="summary" aria-labelledby="resumo">
     <h2 id="resumo">Em resumo</h2>
@@ -84,7 +84,7 @@
   <p>Localidades que você cadastra, comparadas no aparelho com partida e destino para mostrar o alerta no balão. Ficam nas preferências locais do app.</p>
 
   <h3>Métricas das ofertas</h3>
-  <p>Valor, distância, tempo, nota e lucro calculado, exibidos no balão, na notificação e no histórico. Banco local, com no máximo 500 registros; os mais antigos são removidos.</p>
+  <p>Valor, distância, tempo, nota e lucro calculado, exibidos no balão, na notificação e no histórico. Ficam no banco local até você apagar.</p>
 
   <h3>Custos de lucratividade e taxa da plataforma</h3>
   <p>Valores que você informa para calcular custo por km e lucro: custos do carro, km por mês e, se você usar, o modo de cálculo, o período, a taxa e o ganho do plano da plataforma. Ficam nas preferências locais do app e não são enviados.</p>
@@ -102,7 +102,7 @@
   <p>Compra e pagamento são processados pela Google Play. O app consulta e confirma compras diretamente na Play, sem servidor próprio, e guarda um cache local criptografado com Android Keystore, válido offline por até 24 horas. Tokens de compra são usados só na comunicação com a Play e não vão para logs.</p>
 
   <h3>Cota de leituras e recompensas</h3>
-  <p>Contador, limite e identificadores locais de recompensa, para controlar os blocos gratuitos e evitar crédito duplicado. Ficam nas preferências locais, são renovados a cada dia e removidos ao limpar os dados do app. Não são enviados aos anúncios.</p>
+  <p>Contador, limite e identificadores locais de recompensa, para controlar os blocos gratuitos e evitar crédito duplicado. Ficam nas preferências locais e são removidos ao limpar os dados do app. Não são enviados aos anúncios.</p>
 
   <h3>Publicidade (plano gratuito)</h3>
   <p>O SDK do Google AdMob pode coletar e compartilhar IP (e a localização aproximada derivada dele), interações com o app e com anúncios, diagnósticos, Advertising ID, App Set ID e outros identificadores de dispositivo ou conta aplicáveis, transmitidos por TLS ao Google e aos participantes da publicidade, conforme suas escolhas de privacidade.</p>
@@ -126,7 +126,7 @@
 
   <h2 id="publicidade">3. Publicidade e escolhas de privacidade</h2>
   <p>O plano gratuito mostra um banner fixo na tela inicial, abaixo das médias e acima da navegação. Esse banner não libera leituras.</p>
-  <p>O plano gratuito oferece cinco leituras por dia. Ao terminar o bloco, você pode escolher assistir a um anúncio premiado para liberar mais cinco, repetindo o ciclo. Fechar o anúncio antes da recompensa não libera leituras. A cota renova à meia-noite de São Paulo; créditos que sobram não passam para o dia seguinte. O Pro não tem anúncios.</p>
+  <p>O plano gratuito começa com 30 leituras. Quando elas acabam, você pode escolher assistir a um anúncio premiado para liberar mais 30, repetindo o ciclo sempre que quiser. Fechar o anúncio antes da recompensa não libera leituras, e a cota não renova sozinha com o tempo. O Pro não tem anúncios.</p>
   <p>Anúncios só são pedidos depois de confirmado o plano gratuito e a autorização do UMP. Quando exigido, a mensagem de consentimento aparece antes. Você pode mudar suas escolhas em Configurações › Dados › Privacidade dos anúncios, quando o UMP exigir essa opção. Recusar a personalização pode permitir anúncios limitados, conforme a decisão do UMP; isso nunca autoriza o uso de imagens, OCR ou endereços para publicidade.</p>
   <p>Dados técnicos de publicidade são tratados para publicidade, análise e prevenção a fraude, com retenção definida pelos fornecedores. O processamento pode ocorrer fora do Brasil. Consulte a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a> e <a href="https://policies.google.com/technologies/partner-sites">como o Google usa dados de parceiros</a>. O Advertising ID pode ser redefinido ou excluído nas configurações do Android. Limpar os dados do app não apaga o que os fornecedores já trataram.</p>
 
@@ -163,7 +163,7 @@
 
   <h2 id="retencao">6. Armazenamento e retenção</h2>
   <ul>
-    <li><strong>Histórico:</strong> até 500 registros no banco local, com valor, distância, tempo, nota, endereços exibidos e lucro calculado (quando ativado). Os mais antigos são excluídos automaticamente.</li>
+    <li><strong>Histórico:</strong> no banco local, sem limite de corridas, com valor, distância, tempo, nota, endereços exibidos e lucro calculado (quando ativado). Fica até você limpar o histórico, limpar os dados do app ou desinstalar. Até a versão 1.0.32, só as 500 corridas mais recentes eram guardadas.</li>
     <li><strong>Catálogo da Câmera:</strong> metadados dos vídeos gravados pelo app (endereço local, nome, tamanho, duração, horários e sessão), em banco local. Listagem, reprodução e exclusão usam só esses registros.</li>
     <li><strong>Logs de diagnóstico:</strong> três conjuntos (leitura de ofertas, Câmera e execução geral), cada um com um arquivo ativo e até 5 arquivos rotativos de cerca de 2 MiB (cerca de 36 MiB no total), mais até 3 registros de travamento (ANR) de até 512 KiB. Os mais antigos são removidos na rotação e tudo fica no armazenamento interno do app. “Enviar diagnóstico” gera um zip temporário com esses logs e um resumo do aparelho e abre o menu de compartilhamento do Android; você escolhe o destino.</li>
     <li><strong>Vídeos da Câmera:</strong> em <code>Movies/GiraMais</code>, até você apagar. O app não os remove automaticamente. Até a versão 1.0.21, a exclusão seguia o prazo escolhido no app (7, 15 ou 30 dias, ou manual).</li>
